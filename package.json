@@ -1,16 +1,18 @@
 {
-  "name": "snapplus",
+  "name": "snap-plus",
   "version": "1.0.0",
   "private": true,
+  "type": "commonjs",
   "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
   "scripts": {
-    "start": "node server.js"
+    "start": "node gh-restore.js && node server.js"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5"
-  },
-  "engines": {
-    "node": ">=18"
+    "discord.js": "^14.28.1",
+    "express": "^4.19.2",
+    "tweetnacl": "^1.0.3"
   }
 }
